@@ -170,9 +170,9 @@ export default function TechStack() {
         <h2 className="mt-3 font-title text-3xl text-white md:text-4xl">Built on modern, dependable technologies.</h2>
       </div>
 
-      <div className="relative left-1/2 mt-8 h-40 w-screen -translate-x-1/2 overflow-hidden">
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-[#0b0b0c] to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-[#0b0b0c] to-transparent" />
+      <div className="relative left-1/2 mt-8 h-32 w-screen -translate-x-1/2 overflow-hidden sm:h-36 md:h-40">
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-14 bg-gradient-to-r from-[#0b0b0c] to-transparent sm:w-20 md:w-24" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-14 bg-gradient-to-l from-[#0b0b0c] to-transparent sm:w-20 md:w-24" />
 
         <div className="absolute inset-0">
           {renderedItems.map((item, index) => (

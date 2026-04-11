@@ -41,7 +41,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-0 opacity-20 [background:repeating-linear-gradient(0deg,rgba(255,255,255,0.03)_0px,rgba(255,255,255,0.03)_1px,transparent_1px,transparent_3px)]" />
 
       <motion.div
-        className="relative mx-auto grid min-h-screen w-full max-w-6xl gap-10 px-5 py-14 md:grid-cols-2 md:items-center md:gap-14 md:px-8 md:py-20"
+        className="relative mx-auto grid min-h-[88svh] w-full max-w-6xl gap-8 px-5 py-10 sm:gap-10 sm:py-12 md:min-h-screen md:grid-cols-2 md:items-center md:gap-14 md:px-8 md:py-20"
         variants={containerReveal(0.2)}
         initial="hidden"
         whileInView="visible"
@@ -51,12 +51,12 @@ export default function Hero() {
         <p className="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs tracking-[0.22em] text-white/65 backdrop-blur-xl transition duration-300 hover:-translate-y-0.5 hover:border-white/25 hover:bg-white/10 hover:text-white/80">
           FULLSTACK DEVELOPMENT AGENCY
         </p>
-        <h1 className="mt-5 max-w-xl font-title text-5xl leading-[0.92] tracking-[-0.02em] text-white transition duration-300 hover:-translate-y-0.5 hover:drop-shadow-[0_0_18px_rgba(255,255,255,0.12)] md:text-7xl">
+        <h1 className="mt-5 max-w-xl font-title text-4xl leading-[0.94] tracking-[-0.02em] text-white transition duration-300 hover:-translate-y-0.5 hover:drop-shadow-[0_0_18px_rgba(255,255,255,0.12)] sm:text-5xl md:text-7xl">
           Build Premium
           <br />
           Digital Products.
         </h1>
-        <p className="mt-6 max-w-lg text-base leading-relaxed text-white/62 transition duration-300 hover:text-white/75 md:text-lg">
+        <p className="mt-5 max-w-lg text-sm leading-relaxed text-white/62 transition duration-300 hover:text-white/75 sm:mt-6 sm:text-base md:text-lg">
           We design and engineer high-performance web platforms with modern
           frontend systems and reliable Python backends for teams that need to
           move fast and look exceptional.
@@ -73,19 +73,19 @@ export default function Hero() {
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
         style={{ perspective: 1200, y: visualParallaxY }}
-        className="relative min-h-[440px]"
+        className="relative min-h-[320px] sm:min-h-[380px] md:min-h-[440px]"
       >
-        <div className="pointer-events-none absolute inset-0 m-auto h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(206,219,255,0.23)_0%,rgba(132,144,172,0.05)_48%,transparent_72%)] blur-2xl" />
+        <div className="pointer-events-none absolute inset-0 m-auto h-48 w-48 rounded-full bg-[radial-gradient(circle,rgba(206,219,255,0.23)_0%,rgba(132,144,172,0.05)_48%,transparent_72%)] blur-2xl sm:h-56 sm:w-56 md:h-64 md:w-64" />
 
         <motion.div
           style={{ rotateX, rotateY }}
-          className="relative mx-auto mt-4 flex h-[420px] w-full max-w-[460px] items-center justify-center rounded-[2rem] border border-white/12 bg-white/[0.045] shadow-[0_25px_60px_-35px_rgba(0,0,0,0.9)] backdrop-blur-2xl"
+          className="relative mx-auto mt-2 flex h-[320px] w-full max-w-[460px] items-center justify-center rounded-[2rem] border border-white/12 bg-white/[0.045] shadow-[0_25px_60px_-35px_rgba(0,0,0,0.9)] backdrop-blur-2xl sm:mt-3 sm:h-[380px] md:mt-4 md:h-[420px]"
         >
           <motion.div
             style={{ x, y }}
             animate={{ rotateZ: [0, 6, 0, -6, 0], y: [0, -6, 0, 6, 0] }}
             transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
-            className="relative h-64 w-64"
+            className="relative h-48 w-48 sm:h-56 sm:w-56 md:h-64 md:w-64"
           >
             <div className="absolute inset-0 rounded-full border border-white/35 bg-[radial-gradient(circle_at_30%_28%,rgba(255,255,255,0.42),rgba(205,215,238,0.18)_30%,rgba(130,142,167,0.08)_60%,rgba(80,87,102,0.03)_100%)] shadow-[inset_0_1px_20px_rgba(255,255,255,0.28),0_24px_50px_-30px_rgba(164,178,214,0.72)]" />
             <motion.div
