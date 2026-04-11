@@ -49,7 +49,7 @@ function usePointerParallax() {
   return { rotateX, rotateY, handlePointerMove, reset }
 }
 
-function PreviewVideo({ src, videoRef, isHovered, shouldLoad }) {
+function PreviewVideo({ src, videoRef, shouldPlay, shouldLoad }) {
   useEffect(() => {
     const video = videoRef.current
     if (!video) return undefined
@@ -75,7 +75,7 @@ function PreviewVideo({ src, videoRef, isHovered, shouldLoad }) {
     if (!video) return undefined
 
     const play = async () => {
-      if (isHovered) {
+      if (shouldPlay) {
         try {
           video.playbackRate = 1
           await video.play()
@@ -88,7 +88,7 @@ function PreviewVideo({ src, videoRef, isHovered, shouldLoad }) {
     }
 
     void play()
-  }, [isHovered, videoRef])
+  }, [shouldPlay, videoRef])
 
   return (
     <video
@@ -117,7 +117,19 @@ export default function ProjectShowcaseCard({
 
   const { rotateX, rotateY, handlePointerMove, reset } = usePointerParallax()
   const [isHovered, setIsHovered] = useState(false)
+  const [canHover, setCanHover] = useState(true)
   const stackText = Array.isArray(stack) ? stack.join(', ') : stack
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia('(hover: hover) and (pointer: fine)')
+    const syncCanHover = () => setCanHover(mediaQuery.matches)
+
+    syncCanHover()
+    mediaQuery.addEventListener('change', syncCanHover)
+    return () => mediaQuery.removeEventListener('change', syncCanHover)
+  }, [])
+
+  const shouldPlayPreview = shouldLoad && (!canHover || isHovered)
 
   return (
     <motion.article
@@ -151,7 +163,7 @@ export default function ProjectShowcaseCard({
           <PreviewVideo
             src={videoSrc}
             videoRef={videoRef}
-            isHovered={isHovered}
+            shouldPlay={shouldPlayPreview}
             shouldLoad={shouldLoad}
           />
         </motion.div>
