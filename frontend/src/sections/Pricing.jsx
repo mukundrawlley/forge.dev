@@ -7,7 +7,6 @@ import { containerReveal, itemReveal, revealViewport } from '../utils/motionVari
 const plans = [
   {
     name: 'Basic',
-    timeline: '2 weeks',
     price: 'Launch-ready landing page',
     features: ['Hero + sections', 'Responsive build', 'Contact form'],
     details:
@@ -15,7 +14,6 @@ const plans = [
   },
   {
     name: 'Standard',
-    timeline: '4 weeks',
     price: 'Most chosen for agency sites',
     features: ['Multi-section site', 'Motion polish', 'Backend integration'],
     details:
@@ -23,7 +21,6 @@ const plans = [
   },
   {
     name: 'Premium',
-    timeline: '6+ weeks',
     price: 'Custom product experience',
     features: ['Advanced UI system', 'Fullstack build', 'Post-launch support'],
     details:
@@ -266,7 +263,6 @@ export default function Pricing() {
           >
             <p className="text-xs uppercase tracking-[0.24em] text-white/45 transition duration-300 group-hover:text-black/55">{plan.name}</p>
             <h3 className="mt-4 font-title text-2xl text-white transition duration-300 group-hover:translate-x-0.5 group-hover:text-black">{plan.price}</h3>
-            <p className="mt-2 text-sm text-white/58 transition duration-300 group-hover:text-black/70">{plan.timeline}</p>
 
             <ul className="mt-5 space-y-3 text-sm text-white/68 transition duration-300 group-hover:text-black/78">
               {plan.features.map((feature) => (
