@@ -48,15 +48,15 @@ export default function Hero() {
         viewport={revealViewport}
       >
       <motion.div variants={itemReveal}>
-        <p className="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs tracking-[0.22em] text-white/65 backdrop-blur-xl">
+        <p className="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs tracking-[0.22em] text-white/65 backdrop-blur-xl transition duration-300 hover:-translate-y-0.5 hover:border-white/25 hover:bg-white/10 hover:text-white/80">
           FULLSTACK DEVELOPMENT AGENCY
         </p>
-        <h1 className="mt-5 max-w-xl font-title text-5xl leading-[0.92] tracking-[-0.02em] text-white md:text-7xl">
+        <h1 className="mt-5 max-w-xl font-title text-5xl leading-[0.92] tracking-[-0.02em] text-white transition duration-300 hover:-translate-y-0.5 hover:drop-shadow-[0_0_18px_rgba(255,255,255,0.12)] md:text-7xl">
           Build Premium
           <br />
           Digital Products.
         </h1>
-        <p className="mt-6 max-w-lg text-base leading-relaxed text-white/62 md:text-lg">
+        <p className="mt-6 max-w-lg text-base leading-relaxed text-white/62 transition duration-300 hover:text-white/75 md:text-lg">
           We design and engineer high-performance web platforms with modern
           frontend systems and reliable Python backends for teams that need to
           move fast and look exceptional.

@@ -1,0 +1,113 @@
+.custom-cursor-root {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20000;
+}
+
+.custom-cursor-dot,
+.custom-cursor-trail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 999px;
+  pointer-events: none;
+  will-change: transform, opacity, width, height, box-shadow, background-color;
+}
+
+.custom-cursor-dot {
+  width: 16px;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 0 16px rgba(255, 255, 255, 0.26),
+    0 0 28px rgba(255, 255, 255, 0.14),
+    0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: width 0.18s ease, height 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, opacity 0.16s ease;
+}
+
+.custom-cursor-trail {
+  width: 38px;
+  height: 38px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow:
+    0 0 26px rgba(255, 255, 255, 0.2),
+    0 0 42px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: width 0.25s ease, height 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, opacity 0.18s ease;
+}
+
+.custom-cursor-root.is-interactive .custom-cursor-dot {
+  width: 22px;
+  height: 22px;
+  background: rgba(255, 255, 255, 0.38);
+  box-shadow:
+    0 0 20px rgba(255, 255, 255, 0.35),
+    0 0 34px rgba(255, 255, 255, 0.18),
+    0 0 0 1px rgba(255, 255, 255, 0.13) inset;
+}
+
+.custom-cursor-root.is-interactive .custom-cursor-trail {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 0 36px rgba(255, 255, 255, 0.28),
+    0 0 52px rgba(255, 255, 255, 0.14);
+}
+
+.custom-cursor-root.is-pressed .custom-cursor-dot {
+  width: 13px;
+  height: 13px;
+}
+
+.custom-cursor-root.is-pressed .custom-cursor-trail {
+  width: 32px;
+  height: 32px;
+}
+
+.custom-cursor-root.is-hidden-for-text .custom-cursor-dot,
+.custom-cursor-root.is-hidden-for-text .custom-cursor-trail {
+  opacity: 0;
+}
+
+.custom-cursor-root.is-outside-window .custom-cursor-dot,
+.custom-cursor-root.is-outside-window .custom-cursor-trail {
+  opacity: 0;
+}
+
+.custom-cursor-root.is-on-light .custom-cursor-dot {
+  background: rgba(0, 0, 0, 0.44);
+  border: 1px solid rgba(0, 0, 0, 0.68);
+  box-shadow:
+    0 0 14px rgba(0, 0, 0, 0.34),
+    0 0 24px rgba(0, 0, 0, 0.18),
+    0 0 0 1px rgba(0, 0, 0, 0.16) inset;
+}
+
+.custom-cursor-root.is-on-light .custom-cursor-trail {
+  background: rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.24);
+  box-shadow:
+    0 0 22px rgba(0, 0, 0, 0.2),
+    0 0 36px rgba(0, 0, 0, 0.1);
+}
+
+.custom-cursor-root.is-on-popup-light .custom-cursor-dot {
+  border-color: rgba(0, 0, 0, 0.92);
+}
+
+.custom-cursor-root.is-on-popup-light .custom-cursor-trail {
+  border-color: rgba(0, 0, 0, 0.78);
+}
+
+@media (hover: none), (pointer: coarse) {
+  .custom-cursor-root {
+    display: none;
+  }
+}
